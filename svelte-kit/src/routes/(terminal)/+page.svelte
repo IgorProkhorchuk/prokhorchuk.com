@@ -70,7 +70,7 @@
 
 <div class="section">
   <p><span class="prompt">$</span> whoami</p>
-  <p>I make business software work together. Or at least I keep busy trying.</p>
+  <p>Hi, I'm Igor.</p>
 </div>
 
 <div class="section">
@@ -88,16 +88,16 @@
   <p><span class="prompt">$</span> ls ~/projects</p>
   <p>things that started as “this should be a quick script” usually end up here:</p>
   <ul>
-    <li>
+    <!-- <li>
       <span>GitLab</span>:
       <a href="https://gitlab.com/IgorProkhorchuk" class="linkContacts">
         gitlab.com/IgorProkhorchuk
       </a>
-    </li>
-    <!-- <li>
+    </li> -->
+    <li>
       <span>Github</span>:
       <a href="https://github.com/IgorProkhorchuk" class="linkContacts">github.com/IgorProkhorchuk</a>
-    </li> -->
+    </li>
   </ul>
 </div>
 
