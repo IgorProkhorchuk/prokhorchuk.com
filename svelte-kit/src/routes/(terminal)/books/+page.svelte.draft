@@ -1,0 +1,30 @@
+<script lang="ts">
+  import { onMount } from 'svelte';
+  import { detectLocale, t, type Locale } from '$lib/i18n';
+
+  let locale: Locale = detectLocale();
+
+  onMount(() => {
+    locale = detectLocale();
+  });
+</script>
+
+<svelte:head>
+  <title>{t(locale, 'books-title')} | Igor Prokhorchuk</title>
+</svelte:head>
+
+<div class="header">
+  <h1 class="main-title">
+    <a href="/">..</a><span class="prompt">/</span>books<span class="prompt">:~$</span>
+    <span class="cursor">_</span>
+  </h1>
+</div>
+
+<div class="section">
+  <p><span class="prompt">$</span> cat reading-list.txt</p>
+  <p>{t(locale, 'books-todo')}<br />{t(locale, 'books-joke')}</p>
+</div>
+
+<div class="section">
+  <p><span class="prompt">$</span> <span class="cursor">_</span></p>
+</div>

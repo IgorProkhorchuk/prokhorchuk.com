@@ -6,15 +6,6 @@ import { defineConfig } from 'vite';
 export default defineConfig({
 	plugins: [sveltekit({
 		preprocess: vitePreprocess(),
-		adapter: adapter({ fallback: '404.html' }),
-		prerender: {
-			handleHttpError: ({ path, message }) => {
-				if (path === '/books') {
-					console.log('Ignoring 404 for /books');
-					return;
-				}
-				throw new Error(message);
-			}
-		}
+		adapter: adapter({ fallback: '404.html' })
 	})]
 });

@@ -1,5 +1,7 @@
 <script lang="ts">
   import { onMount } from "svelte";
+  import NewYearGreeting from "#lib/NewYearGreeting.svelte";
+
   const titleFrames = [
     'p',
     'pr',
@@ -67,6 +69,8 @@
     <span class="cursor">_</span>
   </h1>
 </div>
+
+<NewYearGreeting />
 
 <div class="section">
   <p><span class="prompt">$</span> whoami</p>
